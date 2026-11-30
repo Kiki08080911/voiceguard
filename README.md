@@ -62,7 +62,6 @@ gantt
     title 聲守健康（VoiceGuard）專題時程
     dateFormat YYYY-MM-DD
     axisFormat %m/%d
-    todayMarker off
     section 交接與分析
     A 專題交接與系統準備     :crit, a, 2026-10-01, 31d
     B 系統需求分析（hw3）    :b, 2026-10-01, 17d
