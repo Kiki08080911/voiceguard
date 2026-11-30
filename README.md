@@ -62,19 +62,20 @@ gantt
     title 聲守健康（VoiceGuard）專題時程
     dateFormat YYYY-MM-DD
     axisFormat %m/%d
+    todayMarker off
     section 交接與分析
-    A 專題交接與競賽系統準備       :crit, a, 2026-10-01, 31d
-    B 系統需求分析與使用案例（hw3） :b, 2026-10-01, 17d
+    A 專題交接與系統準備     :crit, a, 2026-10-01, 31d
+    B 系統需求分析（hw3）    :b, 2026-10-01, 17d
     section 設計與實戰檢討
-    C 系統架構與 UML 設計（hw4）   :c, after b, 14d
-    D 系統展演排練與問題統整       :crit, d, after a, 7d
-    E 實戰競賽發表與賽後檢討       :crit, e, after d, 8d
+    C 系統設計 UML（hw4）    :c, after b, 14d
+    D 展演排練與檢討         :crit, d, after a, 7d
+    E 競賽發表與檢討         :crit, e, after d, 8d
     section 修正與最佳化
-    F 文獻驗證與系統架構修正       :crit, f, after e, 10d
-    G 進階競賽籌備與多場次驗證     :g, after f, 10d
-    H 核心演算法與介面最佳化       :crit, h, after f, 17d
+    F 文獻驗證與修正         :crit, f, after e, 10d
+    G 進階競賽籌備           :g, after f, 10d
+    H 演算法與介面優化       :crit, h, after f, 17d
     section 測試與期末發表
-    I 整合測試、文件定稿與期末發表 :crit, i, after h, 9d
+    I 測試與期末發表         :crit, i, after h, 9d
 ```
 
 紅色（crit）為關鍵路徑上的作業。
